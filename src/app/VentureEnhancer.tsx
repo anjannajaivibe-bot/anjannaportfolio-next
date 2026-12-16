@@ -1,23 +1,11 @@
-"use client";
-
 import Image from "next/image";
-import { useEffect, useState } from "react";
-import { createPortal } from "react-dom";
 
 function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
 
 export default function VentureEnhancer() {
-  const [target, setTarget] = useState<Element | null>(null);
-
-  useEffect(() => {
-    setTarget(document.querySelector(".venture-strip"));
-  }, []);
-
-  if (!target) return null;
-
-  return createPortal(
+  return (
     <>
       <a className="venture-logo-card" href="https://www.srisuprajainfracon.com" target="_blank" rel="noreferrer">
         <span>Professional assignment · Real estate</span>
@@ -37,7 +25,6 @@ export default function VentureEnhancer() {
         <p>Digital marketing · Booking systems · Reporting</p>
         <Arrow />
       </a>
-    </>,
-    target,
+    </>
   );
 }

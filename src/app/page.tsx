@@ -1,3 +1,4 @@
+import VentureEnhancer from "./VentureEnhancer";
 import Image from "next/image";
 
 const markets = ["Saudi Arabia", "UAE", "Kuwait", "Bahrain", "Qatar", "Egypt"];
@@ -54,6 +55,7 @@ export default function Home() {
           <a href="#story">Story</a>
           <a href="#work">Work</a>
           <a href="#contact">Connect</a>
+          <a className="floating-contact" href="https://wa.me/919640753929" target="_blank" rel="noreferrer" aria-label="Chat with Anjanna Margam on WhatsApp">Let&apos;s talk <Arrow /></a>
         </nav>
       </header>
 
@@ -62,6 +64,7 @@ export default function Home() {
           <div className="hero-orbit" aria-hidden="true"><span>1997</span><i>career began</i></div>
           <div className="hero-index" aria-hidden="true">01 / 10</div>
           <div className="hero-content">
+            <p className="hero-name">Anjanna Margam</p>
             <p className="kicker"><span /> Merchandise planning · Commercial strategy · Digital growth</p>
             <h1><span>Merchandise planning.</span><span>Commercial strategy.</span><em>Digital growth.</em></h1>
             <div className="hero-lower">
@@ -73,7 +76,7 @@ export default function Home() {
             </div>
           </div>
           <div className="portrait-slice">
-            <Image src="/images/anjanna-portfolio-portrait.jpg" alt="Portrait of Anjanna Margam in a charcoal suit and white shirt"  fill priority sizes="(max-width: 760px) 42vw, 28vw" />
+            <Image src="/images/anjanna-portfolio-portrait.jpg" alt="Portrait of Anjanna Margam in a charcoal suit and white shirt"  fill priority sizes="(max-width: 760px) min(90vw, 310px), min(34vw, 380px)" />
             <p><span>Based in</span> Hyderabad, India</p>
           </div>
           <div className="hero-footer"><span>Scroll to explore</span><i /></div>
@@ -170,6 +173,7 @@ export default function Home() {
             <a href="https://jaivibe.com" target="_blank" rel="noreferrer"><span>Founded · Digital marketing</span><strong>JaiVibe</strong><p>Websites · SEO · Campaigns</p><Arrow /></a>
             <a href="https://biomedicalservices.jaivibe.com" target="_blank" rel="noreferrer"><span>Business initiative · Healthcare services</span><strong>Biomedical<br />Services</strong><p>Biomedical equipment · Services</p><Arrow /></a>
             <a href="https://safemove.jaivibe.com" target="_blank" rel="noreferrer"><span>Business initiative · Relocation</span><strong>Safe<span>Move</span></strong><p>Packing · Moving services</p><Arrow /></a>
+            <VentureEnhancer />
           </div>
         </section>
 
@@ -186,7 +190,6 @@ export default function Home() {
       </main>
 
       <footer><a className="monogram" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Anjanna Margam</p><span>Hyderabad · India</span></footer>
-      <a className="floating-contact" href="https://wa.me/919640753929" target="_blank" rel="noreferrer" aria-label="Chat with Anjanna Margam on WhatsApp">Let&apos;s talk <Arrow /></a>
     </>
   );
 }
