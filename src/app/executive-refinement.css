@@ -109,7 +109,17 @@ main section { scroll-margin-top:16px; }
 .venture-strip strong { margin:auto 0; font-size:clamp(1.6rem,2.9vw,2.6rem); line-height:1.1; letter-spacing:-.035em; overflow-wrap:anywhere; }
 .venture-strip strong span,.venture-strip>a:hover strong span { color:var(--acid); }
 .venture-strip>a>span:last-child { color:var(--acid); top:24px; right:24px; font-size:1.1rem; }
-.venture-strip img { max-width:100%; max-height:86px; object-fit:contain; object-position:left center; }
+.venture-strip .venture-logo-box { height:128px; aspect-ratio:auto; margin:0; }
+.venture-strip img { object-fit:contain; object-position:center; padding:8px; }
+.venture-strip .venture-logo-card strong { margin:0; }
+@media (min-width:1051px) {
+  .venture-strip { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .venture-strip>a { grid-column:span 2; }
+  .venture-strip>.venture-logo-card { grid-column:span 3; }
+}
+@media (min-width:761px) and (max-width:1050px) {
+  .venture-strip>a:first-child { grid-column:1 / -1; min-height:0; }
+}
 .venture-strip p { margin:0; }
 .contact { color:var(--paper); background:var(--graphite); border-top:1px solid var(--line); }
 .contact h2 { margin:24px 0 0; }
